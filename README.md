@@ -114,10 +114,16 @@ A collection of tools and technologies I use, explore or learn.
 
 ## `05 / GITHUB`
 
+## `05 / GITHUB`
+
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Trapslang&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7CFC00&icon_color=A78BFA&text_color=C9D1D9&ring_color=7CFC00" alt="GitHub statistics" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trapslang&layout=compact&hide_border=true&bg_color=0D1117&title_color=7CFC00&text_color=C9D1D9" alt="Most used languages" />
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Trapslang&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7CFC00&icon_color=A78BFA&text_color=C9D1D9&ring_color=7CFC00" alt="GitHub statistics" />
+</p>
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trapslang&layout=compact&hide_border=true&bg_color=0D1117&title_color=7CFC00&text_color=C9D1D9" alt="Most used languages" />
+</p>
 
 <br />
 
