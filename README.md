@@ -114,8 +114,6 @@ A collection of tools and technologies I use, explore or learn.
 
 ## `05 / GITHUB`
 
-## `05 / GITHUB`
-
 <div align="center">
 
 <p>
